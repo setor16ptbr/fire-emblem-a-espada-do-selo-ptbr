@@ -1,10 +1,11 @@
 ![Fire Emblem: A Espada do Selo · Tradução PT-BR · Setor 16](docs/img/capa.png)
 
-# Fire Emblem: Fuuin no Tsurugi (PT-BR)
+# Fire Emblem: A Espada do Selo (PT-BR)
 
 Tradução de **Fire Emblem: Fuuin no Tsurugi** (Game Boy Advance, Nintendo e
 Intelligent Systems, 2002) para o português do Brasil, feita pelo **Setor 16**.
-Na tela-título, o pergaminho diz **A Espada do Selo**.
+Em português, **Fire Emblem: A Espada do Selo**, o nome que o pergaminho da
+tela-título mostra.
 
 **[Baixar a versão mais recente (Releases)](../../releases/latest)**
 
