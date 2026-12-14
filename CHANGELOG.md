@@ -1,5 +1,10 @@
 # Histórico de versões
 
+## v1.1 (13/12/2026)
+
+- "LV" virou "NV" na ficha de status e nas outras janelas que usam esse
+  rótulo.
+
 ## v1.0 (13/12/2026)
 
 - Primeira versão pública.
