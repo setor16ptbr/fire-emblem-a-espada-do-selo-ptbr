@@ -1,0 +1,17 @@
+# Histórico de versões
+
+## v1.0 (13/12/2026)
+
+- Primeira versão pública.
+- Todo o texto do jogo traduzido do japonês: diálogos, conversas de apoio,
+  epílogos, menus, itens, classes, descrições, janelas de ajuda e mensagens
+  de batalha.
+- Quatro rodadas de revisão: fidelidade ao japonês, gramática,
+  consistência de nomes e tratamentos, e naturalidade.
+- Gráficos com texto traduzidos na letra original: tela-título, menus,
+  títulos de capítulo, faixas de turno, status, preparação, mapa-múndi,
+  Mapa Desafio, Arena de Conexão, tela de batalha, fim de jogo, narrações
+  do final e demonstração de classes da tela inicial.
+- Lenda da abertura e narração do jogo novo em português.
+- Fonte com acentos, também nas maiúsculas.
+- Bloco da tradução nos créditos finais.

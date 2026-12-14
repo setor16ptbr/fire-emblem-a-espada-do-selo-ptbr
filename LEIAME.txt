@@ -1,0 +1,321 @@
+================================================================================
+
+     ####  #####  #####   ###   ####        #     ###
+    #      #        #    #   #  #   #      ##    #
+     ###   ###      #    #   #  ####        #    ####
+        #  #        #    #   #  #  #        #    #   #
+    ####   #####    #     ###   #   #      ###    ###
+
+                          S E T O R   1 6
+                 traduções de jogos para o português
+
+================================================================================
+
+                      FIRE EMBLEM: FUUIN NO TSURUGI
+                           A Espada do Selo
+                    tradução para o português do Brasil
+                              versão 1.0
+                         13 de dezembro de 2026
+
+================================================================================
+ ÍNDICE
+================================================================================
+
+  1. O jogo
+  2. Sobre esta tradução
+  3. O que você precisa
+  4. Como aplicar o patch
+  5. Notas de tradução (para puristas)
+  6. Problemas conhecidos e limitações
+  7. Detalhes técnicos
+  8. Uso de inteligência artificial
+  9. Créditos e agradecimentos
+ 10. Histórico de versões
+ 11. Aviso legal
+
+================================================================================
+ 1. O JOGO
+================================================================================
+
+  Título .......... Fire Emblem: Fuuin no Tsurugi (封印の剣, "A Espada do
+                    Selo"; em inglês, "The Binding Blade")
+  Plataforma ...... Game Boy Advance
+  Produção ........ Intelligent Systems; publicado pela Nintendo (2002)
+  Gênero .......... RPG tático
+  Versão base ..... Fire Emblem - Fuuin no Tsurugi (Japan)
+
+  O continente de Elibe vive em paz há mil anos, desde que os humanos
+  venceram os dragões na Guerra dos Dragões. Quando o reino de Bern invade
+  a Liga de Lycia, Roy, filho do marquês de Pherae, assume o comando das
+  tropas do pai doente e parte para a guerra.
+
+  O jogo saiu só no Japão. É o primeiro Fire Emblem do Game Boy Advance e
+  a primeira aparição de Roy, que depois ficou conhecido no Super Smash
+  Bros. Melee.
+
+================================================================================
+ 2. SOBRE ESTA TRADUÇÃO
+================================================================================
+
+  Todo o texto do jogo foi traduzido a partir do japonês:
+
+    - diálogos de todos os capítulos, incluindo os secundários (os "x"), as
+      conversas de apoio e os epílogos de cada personagem;
+    - menus, itens, armas, magias, classes, descrições, janelas de ajuda
+      (botão R) e mensagens de batalha;
+    - a lenda da abertura, que tem fonte própria, e a narração do jogo novo,
+      que é imagem;
+    - os gráficos com texto, na letra de cada um: tela-título (com o
+      pergaminho "A Espada do Selo" e "Pressione START"), menu principal,
+      Extras, títulos dos 44 capítulos, faixas de turno (SEU TURNO, TURNO
+      INIMIGO, TURNO ALIADO), status e lista de unidades, preparação,
+      mapa-múndi, Mapa Desafio, Arena de Conexão, tela de batalha (PRE,
+      DAN, SEM DANO!, ERROU, Novo nível!), fim de jogo, avaliação, as
+      narrações do final e a demonstração de classes da tela inicial.
+
+  A fonte do jogo ganhou á à â ã é ê í ó ô õ ú ç, também em maiúsculas.
+  Os créditos finais ganharam o bloco "PORTUGUESE TRANSLATION / Epion -
+  Setor Dezesseis".
+
+  A tradução é nova, feita do original japonês. O patch em inglês foi
+  usado como base técnica (seção 7) e como comparação: onde o inglês muda
+  o sentido, corta ou acrescenta, seguimos o japonês (seção 5).
+
+  A tradução foi feita com ajuda de IA e revisada por uma pessoa; a seção 8
+  explica quem fez o quê.
+
+================================================================================
+ 3. O QUE VOCÊ PRECISA
+================================================================================
+
+  A ROM japonesa original, sem nenhum patch:
+
+    Fire Emblem - Fuuin no Tsurugi (Japan)
+    Arquivo .gba, 8.388.608 bytes (8 MiB)
+      CRC32 : D38763E1
+      MD5   : 8643fe7632d4895dcaaca230475e70fb
+      SHA-1 : a57095da867de4d585c33d4394712986245fe6ca
+
+  Confira o seu arquivo antes de aplicar (por exemplo, no site
+  https://www.romhacking.net/hash/ ou com qualquer programa de checksum). Se
+  o CRC32 for outro, o patch não vai funcionar: arrume uma ROM certa.
+
+  A ROM com o patch em inglês, ou com qualquer outro patch, NÃO serve: o
+  nosso patch já inclui tudo. Se a ROM estiver em .zip ou .7z, extraia o
+  .gba antes.
+
+================================================================================
+ 4. COMO APLICAR O PATCH
+================================================================================
+
+  Arquivo: Fire Emblem - Fuuin no Tsurugi (Japan) [PT-BR v1.0] (Setor 16).bps
+
+    - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
+      Escolha a ROM original em "ROM file", o .bps em "Patch file" e clique
+      em "Apply patch". O site baixa a ROM traduzida.
+    - Flips (Floating IPS), em qualquer sistema: "Apply Patch", escolha o
+      .bps, a ROM original e onde salvar a traduzida.
+
+  Depois de aplicar, a ROM traduzida deve ter:
+
+      Tamanho : 9.401.668 bytes
+      CRC32   : 5763D1CE
+      SHA-1   : 79f9a70aeb36b0654a4602e300e6fafea5088bec
+
+  Abra a ROM no emulador. A tela-título deve mostrar o pergaminho "A Espada
+  do Selo" e, embaixo, "Tradução: Setor 16".
+
+  Saves: comece um jogo novo. Saves (.sav) e save states (estados salvos
+  do emulador) feitos na versão japonesa ou na inglesa não foram testados
+  com este patch.
+
+================================================================================
+ 5. NOTAS DE TRADUÇÃO (PARA PURISTAS)
+================================================================================
+
+  5.1 Regras gerais
+
+    - O japonês decide o sentido. O inglês serviu de comparação; quando ele
+      muda uma fala, corta ou inventa, ficamos com o japonês.
+    - Adaptamos só quando a piada, o trocadilho ou a referência não
+      existiria em português. Cada adaptação foi decidida por uma pessoa,
+      com as opções e o original ao lado.
+    - Nomes de lugar seguem o patch em inglês, para quem conhece a série
+      em inglês reconhecer o mapa: Lycia, Bern, Etruria, Ilia, Sacae,
+      Caldonia, Ilhas Ocidentais, Santuário do Dragão, Arcadia, Missur.
+    - Nomes de personagens seguem a grafia oficial da série.
+
+  5.2 Termos centrais
+
+    封印の剣 .............. Espada do Selo (é a espada que sela, não a que
+                            foi selada)
+    人竜戦役 .............. Guerra dos Dragões
+    八神将 / 神将器 ........ Oito Generais Divinos / Armas Divinas
+    竜騎士 / 飛竜 .......... Cavaleiro Dragão / dragão alado (o japonês joga
+                            com cavaleiros de dragão e dragões de verdade)
+    理 (magia) ............ Natureza, no trio Natureza / Luz / Trevas
+    倭刀 .................. Wo Dao
+    司祭 .................. Sacerdote
+    暗闇の巫女 ............ Sacerdotisa das Trevas
+    剣聖 .................. Santo da Espada
+    神 .................... "Santa Elimine" nas preces e bênçãos, como no
+                            inglês; "Deus" quando é a divindade como
+                            conceito
+
+  5.3 Tratamentos
+
+    〜様 .................. Senhor Roy; Senhorita, para damas
+    〜殿 / 〜どの ........... Senhor Noah
+    〜卿 .................. Lorde Erik
+    姫 .................... Princesa (também para Clarine e Lilina)
+    父上 / 兄上 ............ Pai / Irmão
+    閣下 .................. Excelência
+    リグレ公 .............. conde de Reglay, como no Fire Emblem 7
+
+  5.4 Siglas e menus
+
+    A tela é pequena e várias palavras precisaram de abreviação: PV (pontos
+    de vida), For, Mag, Hab, Vel, Sor, Def, Res, Fís, Mov, Prec, Esq, Crít,
+    Atq, VA (velocidade de ataque), Nv. Na tela de batalha: PRE, DAN e CRT.
+    EXP fica como está, porque a sigla é a mesma em português.
+
+    Algumas palavras dos gráficos ficaram mais curtas porque a forma longa
+    não cabe no espaço do original: APERTE START, TEMPO, Augúrio, Batalha,
+    Equipado, "Os herdeiros dos Generais Divinos" e "Novo nível!".
+
+  5.5 O que fica como no original
+
+    - Os créditos finais estão em inglês, como no cartucho japonês; só o
+      bloco da tradução é novo.
+    - O logo FIRE EMBLEM, os títulos das faixas da sala de som e os nomes
+      de lugar escritos no mapa-múndi.
+
+================================================================================
+ 6. PROBLEMAS CONHECIDOS E LIMITAÇÕES
+================================================================================
+
+  - O jogo ainda não foi zerado com a tradução. (Ver seção 8.)
+  - Algumas janelas de menu ficaram justas: um texto pode encostar na
+    borda em telas pouco visitadas.
+  - As telas da Arena de Conexão que só abrem com o cabo link foram
+    traduzidas, mas não testadas.
+
+  Testado no OpenEmu (núcleo mGBA), no Mac. Não foi testado em console real
+  nem em outros emuladores. Se você testar, conte como foi.
+
+  Achou um erro, um texto cortado ou um travamento? Mande:
+    - onde estava e o que fez antes;
+    - se puder, um print e o save (.sav) ou o save state do emulador.
+
+================================================================================
+ 7. DETALHES TÉCNICOS
+================================================================================
+
+  Para quem gosta de saber como foi feito:
+
+  - O texto do jogo fica comprimido (Huffman) numa tabela de 3.342
+    mensagens. Ele foi extraído do japonês e do inglês, traduzido e
+    comprimido de novo com o mesmo esquema. Toda extração e todo build
+    conferem a ida e volta byte a byte.
+  - A base técnica é o patch em inglês v1.2.1: motor de texto com letras
+    latinas, janelas alargadas e gráficos ocidentalizados. O patch PT parte
+    da ROM japonesa limpa e já embute essa base.
+  - Os acentos usam códigos livres da tabela de caracteres, com letras
+    novas nas fontes de diálogo, de sistema e da lenda da abertura.
+  - Os textos de menu fora da tabela de mensagens foram regravados em
+    espaço livre, com todos os ponteiros trocados e conferidos.
+  - Os gráficos com texto estão comprimidos na ROM (LZ77). Foram
+    descomprimidos, redesenhados com as letras do próprio gráfico (as que
+    faltavam, como Ç, Ã e Í, foram desenhadas no mesmo traço) e comprimidos
+    de novo. A animação de "Novo nível!" foi refeita peça por peça para
+    entrar em duas etapas, como a original.
+
+================================================================================
+ 8. USO DE INTELIGÊNCIA ARTIFICIAL
+================================================================================
+
+  Esta tradução foi feita com ajuda de modelos de IA, sob direção e revisão
+  humana. Para ser transparente com quem joga e com a cena, a divisão de
+  trabalho foi esta:
+
+  Claude (Anthropic), modelos Opus e Sonnet
+    - Engenharia reversa e ferramentas: extração e reinserção do texto,
+      fonte com acentos, textos de menu, gráficos, montagem e conferência
+      do patch.
+    - Primeira versão da tradução, em lotes, a partir do japonês, com o
+      glossário e as vozes dos personagens como regra.
+    - Harmonização dos termos entre os lotes, conferência de cada
+      apontamento dos revisores contra o japonês, correções e revisão.
+    - Propostas de adaptação, sempre com opções e o original ao lado, para
+      decisão humana.
+
+  Gemini e DeepSeek
+    - Segunda opinião sobre cada lote da tradução e parte das rodadas de
+      revisão (gramática, consistência e naturalidade). Cada apontamento
+      foi conferido antes de ser aplicado.
+
+  Kimi (pelo OpenCode)
+    - Revisão de fidelidade ao japonês, frase por frase, e parte da revisão
+      de gramática.
+
+  Revisão humana (Epion, Setor 16)
+    - Todas as decisões de nomes, termos, tratamentos e adaptações;
+      revisão; testes jogando, cujos problemas foram levados de volta para
+      correção.
+    - A revisão em jogo NÃO é total: o jogo ainda não foi zerado com a
+      tradução. É por isso que relatos de erro são tão bem-vindos
+      (seção 6).
+
+================================================================================
+ 9. CRÉDITOS E AGRADECIMENTOS
+================================================================================
+
+  SETOR 16
+
+    Epion ........ tradução, direção do projeto, revisão, decisões de
+                   nomes e adaptações, glossário e testes
+
+  BASE TÉCNICA
+
+    Gringe, tabachanker, bookofholsety, bartre, Barth e DrPikachu
+                   ... patch de tradução para o inglês, v1.2.1. O motor de
+                   texto, a fonte latina, as janelas e os gráficos
+                   ocidentalizados deles são a base desta versão. Valeu!
+
+  REFERÊNCIAS
+
+    FireLizard ... tradução literal do roteiro para o inglês (2005),
+                   consultada como referência.
+    Pique ........ tradução anterior para o português, consultada como
+                   comparação. O texto dela não foi usado nesta versão.
+
+  AGRADECIMENTOS
+
+    Intelligent Systems e Nintendo ............. pelo jogo
+
+================================================================================
+ 10. HISTÓRICO DE VERSÕES
+================================================================================
+
+  v1.0 (13/12/2026)
+    - Primeira versão pública. Todo o texto do jogo traduzido do japonês,
+      com quatro rodadas de revisão (fidelidade, gramática, consistência e
+      naturalidade); gráficos com texto traduzidos; fonte com acentos.
+
+================================================================================
+ 11. AVISO LEGAL
+================================================================================
+
+  Esta é uma tradução de fã, sem fins lucrativos e sem relação com a
+  Nintendo ou a Intelligent Systems. Fire Emblem e todo o conteúdo do jogo
+  pertencem aos seus donos.
+
+  Este pacote contém só o patch: nenhum arquivo do jogo. Não pedimos nem
+  distribuímos ROMs. Use o patch com um cartucho que você tenha.
+
+  O patch é livre para distribuição, desde que inalterado e com este
+  LEIAME. Não venda.
+
+================================================================================
+                              Setor 16 · 2026
+================================================================================
