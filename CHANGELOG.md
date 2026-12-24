@@ -1,5 +1,22 @@
 # Histórico de versões
 
+## v1.2.1 (24/12/2026)
+
+- A tela-título agora diz "Aperte START".
+- A espada Durandal passa a ser chamada de "a Espada Ardente" (era "Espada
+  Flamejante"), nas falas, na sala de som e no título do capítulo 8x.
+- O item "Água pura" volta a se chamar "Água benta", como na v1.1.
+- A ajuda de 12 armas e magias não cabia na janela e perdia o fim, às vezes
+  o bônus "+5". Todas cabem agora.
+- Três objetivos invadiam a coluna do lado na tela Estado (capítulo 20x e
+  Mapa Desafio).
+- Títulos de capítulo com espaço entre as palavras.
+- Mapa-múndi: "Reino de Etruria", "Reino de Bern" e "Liga de Lycia"
+  redesenhados com a letra original; a placa mostra "Elibe".
+- Vírgulas que pareciam pontos nas narrações do final.
+- Lenda da abertura: "Q" e "D" não ficam mais cobertos pela letra seguinte.
+- Ficha: "Dados Pessoais" e "Armas e Apoio" não encostam mais na seta.
+
 ## v1.2 (24/12/2026)
 
 - Nomes de itens, armas, magias, cajados, classes, terrenos, menus e siglas

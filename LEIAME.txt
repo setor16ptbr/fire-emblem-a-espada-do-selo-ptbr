@@ -14,7 +14,7 @@
                          FIRE EMBLEM: A ESPADA DO SELO
                         (Fire Emblem: Fuuin no Tsurugi)
                     tradução para o português do Brasil
-                              versão 1.2
+                             versão 1.2.1
                          24 de dezembro de 2026
 
 ================================================================================
@@ -66,7 +66,7 @@
     - a lenda da abertura, que tem fonte própria, e a narração do jogo novo,
       que é imagem;
     - os gráficos com texto, na letra de cada um: tela-título (com o
-      pergaminho "A Espada do Selo" e "Pressione START"), menu principal,
+      pergaminho "A Espada do Selo" e "Aperte START"), menu principal,
       Extras, títulos dos 44 capítulos, faixas de turno (SEU TURNO, TURNO
       INIMIGO, TURNO ALIADO), status e lista de unidades, preparação,
       mapa-múndi, Mapa Desafio, Arena de Conexão, tela de batalha (PRE,
@@ -108,7 +108,7 @@
  4. COMO APLICAR O PATCH
 ================================================================================
 
-  Arquivo: Fire Emblem - Fuuin no Tsurugi (Japan) [PT-BR v1.2] (Setor 16).bps
+  Arquivo: Fire Emblem - Fuuin no Tsurugi (Japan) [PT-BR v1.2.1] (Setor 16).bps
 
     - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
       Escolha a ROM original em "ROM file", o .bps em "Patch file" e clique
@@ -118,9 +118,9 @@
 
   Depois de aplicar, a ROM traduzida deve ter:
 
-      Tamanho : 9.443.973 bytes
-      CRC32   : 62C27969
-      SHA-1   : a21d34f51e793f71eed9e314be461d46cd9c8e1b
+      Tamanho : 9.551.704 bytes
+      CRC32   : 30F73CF7
+      SHA-1   : 34cdaa9e8b6e42a08aeb673c7534464cb615d5b8
 
   Abra a ROM no emulador. A tela-título deve mostrar o pergaminho "A Espada
   do Selo" e, embaixo, "Tradução: Setor 16".
@@ -194,7 +194,8 @@
     - Os créditos finais estão em inglês, como no cartucho japonês; só o
       bloco da tradução é novo.
     - O logo FIRE EMBLEM, os títulos das faixas da sala de som e os nomes
-      de lugar escritos no mapa-múndi.
+      de cidades e regiões escritos no mapa-múndi. Nele, só os reinos de
+      Etruria e Bern e a Liga de Lycia têm o rótulo em português.
 
 ================================================================================
  6. PROBLEMAS CONHECIDOS E LIMITAÇÕES
@@ -302,6 +303,18 @@
 ================================================================================
  10. HISTÓRICO DE VERSÕES
 ================================================================================
+
+  v1.2.1 (24/12/2026)
+    - A tela-título agora diz "Aperte START".
+    - A espada Durandal, passa a ser chamada de "a Espada
+      Ardente" (era "Espada Flamejante").
+    - O item "Água pura" volta a se chamar "Água benta".
+    - A ajuda de 12 armas e magias não cabia na janela e perdia o fim,
+      às vezes o bônus "+5"; três objetivos invadiam a coluna do lado.
+    - Gráficos: espaço entre as palavras nos títulos de capítulo; "Reino
+      de Etruria", "Reino de Bern" e "Liga de Lycia" redesenhados no
+      mapa-múndi; vírgulas nas narrações do final; "Q" e "D" cobertos na
+      lenda da abertura; títulos da ficha longe da seta.
 
   v1.2 (24/12/2026)
     - Nomes de itens, armas, magias, cajados, classes, terrenos, menus e
