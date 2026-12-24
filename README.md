@@ -40,6 +40,7 @@ nenhum patch:
 | | CRC32 | SHA-1 |
 |---|---|---|
 | Original (`.gba`, 8.388.608 bytes) | `D38763E1` | `a57095da867de4d585c33d4394712986245fe6ca` |
+| Traduzida v1.2 (9.443.973 bytes) | `62C27969` | `a21d34f51e793f71eed9e314be461d46cd9c8e1b` |
 | Traduzida v1.1 (9.401.740 bytes) | `2BE05426` | `2505fe0a2a300a4d91aa4354b993dc030d78c1ad` |
 
 Aplique o `.bps` com o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)

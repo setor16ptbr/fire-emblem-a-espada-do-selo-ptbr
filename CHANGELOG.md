@@ -1,5 +1,16 @@
 # Histórico de versões
 
+## v1.2 (24/12/2026)
+
+- Nomes de itens, armas, magias, cajados, classes, terrenos, menus e siglas
+  revistos. As armas que existem no Fire Emblem Heroes seguem o nome dele em
+  português: Aniquiladura, Findaginete, Espada altiva, Sopro vil.
+- As descrições, ajudas, tutoriais e falas que citam esses nomes
+  acompanharam a mudança.
+- "Vila" virou "aldeia" em todo o jogo.
+- "Pedra Demônio" perdia a última letra na lista de itens; agora é
+  "Pedra demôn.".
+
 ## v1.1 (13/12/2026)
 
 - "LV" virou "NV" na ficha de status e nas outras janelas que usam esse
