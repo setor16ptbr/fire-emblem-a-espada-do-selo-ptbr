@@ -1,5 +1,28 @@
 # Histórico de versões
 
+## v1.3 (25/12/2026)
+
+História:
+
+- Mais de 200 textos revistos contra o japonês: erros de sentido, falas em
+  que um personagem parecia falar de outra pessoa quando se dirigia a quem
+  estava na frente dele, e frases truncadas.
+- Guinivere é "Princesa Guinivere" em todo o jogo (às vezes era "Senhorita").
+- Irmãos de sangue se chamam de "meu irmão" ou pelo nome, e não mais de
+  "Irmão Klein" ou "Irmã", que pareciam títulos religiosos.
+- "Ordem das cavaleiras pégaso", sempre no feminino.
+- "Legalistas" no lugar de "facção contra o golpe", em Etruria.
+- "Roy e os outros" aparece bem menos na narração.
+- O riso dos vilões agora é diferente do riso dos bandidos.
+
+Destinos dos personagens, no fim do jogo:
+
+- Com dois personagens na tela, o fim do texto de cima virava um pedaço do
+  texto de baixo. Agora os dois saem completos.
+- Títulos compridos saíam cortados, como "Muralha de Ferro". O campo ficou
+  mais largo, e 15 títulos ganharam nomes mais curtos. O nome "Gwendolyn"
+  também cabe.
+
 ## v1.2.2 (25/12/2026)
 
 - Tela de luta: a seta de vantagem e o ícone cobriam a primeira letra de
