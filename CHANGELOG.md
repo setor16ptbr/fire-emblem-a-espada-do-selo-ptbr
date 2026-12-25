@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## v1.3.1 (25/12/2026)
+
+- Na letra dos menus, usada também nos destinos dos personagens, a vírgula
+  não tinha cauda e parecia ponto, e o ponto e vírgula parecia dois-pontos.
+  Os dois foram redesenhados.
+
 ## v1.3 (25/12/2026)
 
 História:
