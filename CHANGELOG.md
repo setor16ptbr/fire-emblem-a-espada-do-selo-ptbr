@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## v1.2.2 (25/12/2026)
+
+- Tela de luta: a seta de vantagem e o ícone cobriam a primeira letra de
+  nomes longos de arma, como "Lança altiva" e "Lanc. veneno". Agora os nomes
+  ficam legíveis.
+
 ## v1.2.1 (24/12/2026)
 
 - A tela-título agora diz "Aperte START".
