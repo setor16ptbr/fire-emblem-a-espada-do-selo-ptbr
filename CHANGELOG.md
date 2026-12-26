@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## v1.3.2 (26/12/2026)
+
+Nomes iguais aos dos outros Fire Emblem do Setor 16:
+
+- A cavaleira Shanna agora é Shannia, como no Fire Emblem Heroes em
+  português: menus, ficha, falas e destinos.
+- "Pedra de dragão" agora é "pedra do dragão".
+
 ## v1.3.1 (25/12/2026)
 
 - Na letra dos menus, usada também nos destinos dos personagens, a vírgula

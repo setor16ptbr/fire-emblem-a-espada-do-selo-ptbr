@@ -14,7 +14,7 @@
                          FIRE EMBLEM: A ESPADA DO SELO
                         (Fire Emblem: Fuuin no Tsurugi)
                     tradução para o português do Brasil
-                             versão 1.3.1
+                             versão 1.3.2
                          25 de dezembro de 2026
 
 ================================================================================
@@ -108,7 +108,7 @@
  4. COMO APLICAR O PATCH
 ================================================================================
 
-  Arquivo: Fire Emblem - Fuuin no Tsurugi (Japan) [PT-BR v1.3.1] (Setor 16).bps
+  Arquivo: Fire Emblem - Fuuin no Tsurugi (Japan) [PT-BR v1.3.2] (Setor 16).bps
 
     - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
       Escolha a ROM original em "ROM file", o .bps em "Patch file" e clique
@@ -118,9 +118,9 @@
 
   Depois de aplicar, a ROM traduzida deve ter:
 
-      Tamanho : 9.658.508 bytes
-      CRC32   : D41E95A0
-      SHA-1   : 8aec86719538e02d0e00db6261b304d2076c8424
+      Tamanho : 9.672.488 bytes
+      CRC32   : 8618EBED
+      SHA-1   : 3652d8b75e87c3492672ce86dc0992b4a03d58af
 
   Abra a ROM no emulador. A tela-título deve mostrar o pergaminho "A Espada
   do Selo" e, embaixo, "Tradução: Setor 16".
@@ -303,6 +303,11 @@
 ================================================================================
  10. HISTÓRICO DE VERSÕES
 ================================================================================
+
+  v1.3.2 (26/12/2026)
+    - Nomes iguais aos dos outros Fire Emblem do Setor 16: a cavaleira
+      Shanna agora é Shannia, como no Fire Emblem Heroes em português,
+      e "pedra de dragão" agora é "pedra do dragão".
 
   v1.3.1 (25/12/2026)
     - Nos menus e nos destinos dos personagens, a vírgula não tinha
