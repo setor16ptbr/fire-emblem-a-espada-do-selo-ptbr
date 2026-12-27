@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## v1.3.3 (26/12/2026)
+
+- Uma fala do capítulo 1 e trechos de mais cinco conversas saíam pela borda
+  da tela, porque o balão ficava largo demais. As linhas foram quebradas em
+  outro ponto, sem mudar o texto.
+
 ## v1.3.2 (26/12/2026)
 
 Nomes iguais aos dos outros Fire Emblem do Setor 16:
