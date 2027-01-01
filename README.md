@@ -40,6 +40,7 @@ nenhum patch:
 | | CRC32 | SHA-1 |
 |---|---|---|
 | Original (`.gba`, 8.388.608 bytes) | `D38763E1` | `a57095da867de4d585c33d4394712986245fe6ca` |
+| Traduzida v1.3.5 (9.709.204 bytes) | `BF353E86` | `0c356978c057a700e248d2f29cae10d167bb047f` |
 | Traduzida v1.3.4 (9.694.224 bytes) | `694E63E5` | `cda07ebdc96187726f71659a4483118ed94462a6` |
 | Traduzida v1.3.3 (9.674.320 bytes) | `57753E13` | `92fb098099dc19bf8b47e94e7752d0c3cf7a229f` |
 | Traduzida v1.3.2 (9.672.488 bytes) | `8618EBED` | `3652d8b75e87c3492672ce86dc0992b4a03d58af` |

@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## v1.3.5 (01/01/2027)
+
+- 50 trocas de maiúscula e minúscula, quase todas em cargos, títulos e
+  nomes de casas, que agora têm a mesma grafia no jogo todo: "Casa de
+  Pherae", "Igreja de Elimine", "Príncipe Zephiel" e, sem o nome da
+  pessoa, "a princesa". Nenhuma palavra mudou.
+
 ## v1.3.4 (31/12/2026)
 
 - 59 falas corrigidas contra o japonês: erros de sentido, falas em que
