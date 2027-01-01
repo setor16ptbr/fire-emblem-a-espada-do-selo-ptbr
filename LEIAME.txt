@@ -14,8 +14,8 @@
                          FIRE EMBLEM: A ESPADA DO SELO
                         (Fire Emblem: Fuuin no Tsurugi)
                     tradução para o português do Brasil
-                             versão 1.3.3
-                         25 de dezembro de 2026
+                             versão 1.3.4
+                         31 de dezembro de 2026
 
 ================================================================================
  ÍNDICE
@@ -108,7 +108,7 @@
  4. COMO APLICAR O PATCH
 ================================================================================
 
-  Arquivo: Fire Emblem - Fuuin no Tsurugi (Japan) [PT-BR v1.3.3] (Setor 16).bps
+  Arquivo: Fire Emblem - Fuuin no Tsurugi (Japan) [PT-BR v1.3.4] (Setor 16).bps
 
     - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
       Escolha a ROM original em "ROM file", o .bps em "Patch file" e clique
@@ -118,9 +118,9 @@
 
   Depois de aplicar, a ROM traduzida deve ter:
 
-      Tamanho : 9.674.320 bytes
-      CRC32   : 57753E13
-      SHA-1   : 92fb098099dc19bf8b47e94e7752d0c3cf7a229f
+      Tamanho : 9.694.224 bytes
+      CRC32   : 694E63E5
+      SHA-1   : cda07ebdc96187726f71659a4483118ed94462a6
 
   Abra a ROM no emulador. A tela-título deve mostrar o pergaminho "A Espada
   do Selo" e, embaixo, "Tradução: Setor 16".
@@ -222,15 +222,15 @@
 
   - O texto do jogo fica comprimido (Huffman) numa tabela de 3.342
     mensagens. Ele foi extraído do japonês e do inglês, traduzido e
-    comprimido de novo com o mesmo esquema. Toda extração e todo build
-    conferem a ida e volta byte a byte.
+    comprimido de novo com o mesmo esquema. Ao gerar a ROM, a ferramenta
+    relê as mensagens e compara com o texto que foi gravado.
   - A base técnica é o patch em inglês v1.2.1: motor de texto com letras
     latinas, janelas alargadas e gráficos ocidentalizados. O patch PT parte
     da ROM japonesa limpa e já embute essa base.
   - Os acentos usam códigos livres da tabela de caracteres, com letras
     novas nas fontes de diálogo, de sistema e da lenda da abertura.
   - Os textos de menu fora da tabela de mensagens foram regravados em
-    espaço livre, com todos os ponteiros trocados e conferidos.
+    espaço livre, com os ponteiros trocados.
   - Os gráficos com texto estão comprimidos na ROM (LZ77). Foram
     descomprimidos, redesenhados com as letras do próprio gráfico (as que
     faltavam, como Ç, Ã e Í, foram desenhadas no mesmo traço) e comprimidos
@@ -267,8 +267,7 @@
 
   Revisão humana (Epion, Setor 16)
     - Todas as decisões de nomes, termos, tratamentos e adaptações;
-      revisão; testes jogando, cujos problemas foram levados de volta para
-      correção.
+      revisão e testes.
     - A revisão em jogo NÃO é total: o jogo ainda não foi zerado com a
       tradução. É por isso que relatos de erro são tão bem-vindos
       (seção 6).
@@ -303,6 +302,17 @@
 ================================================================================
  10. HISTÓRICO DE VERSÕES
 ================================================================================
+
+  v1.3.4 (31/12/2026)
+    - 59 falas corrigidas contra o japonês: erros de sentido, falas em
+      que alguém falava da pessoa à sua frente como se ela não estivesse
+      ali, e a grafia de títulos, como "Príncipe Myrddin".
+    - Narração entre capítulos: nove linhas apagavam um pedaço da
+      moldura da janela. Só as quebras de linha mudaram.
+    - "Tropa Thea" saía cortado no mapa e na batalha e virou "Trop.
+      Thea"; o nome de uma classe perdia a última letra na ficha.
+    - Arena: a seta de continuar saía pela borda da tela.
+    - Nas falas, o ponto e vírgula parecia dois-pontos. Ganhou cauda.
 
   v1.3.3 (26/12/2026)
     - Uma fala do capítulo 1 e trechos de mais cinco conversas saíam
@@ -357,9 +367,8 @@
       esse rótulo.
 
   v1.0 (13/12/2026)
-    - Primeira versão pública. Todo o texto do jogo traduzido do japonês,
-      com quatro rodadas de revisão (fidelidade, gramática, consistência e
-      naturalidade); gráficos com texto traduzidos; fonte com acentos.
+    - Primeira versão pública. Todo o texto do jogo traduzido do japonês;
+      gráficos com texto traduzidos; fonte com acentos.
 
 ================================================================================
  11. AVISO LEGAL

@@ -40,6 +40,7 @@ nenhum patch:
 | | CRC32 | SHA-1 |
 |---|---|---|
 | Original (`.gba`, 8.388.608 bytes) | `D38763E1` | `a57095da867de4d585c33d4394712986245fe6ca` |
+| Traduzida v1.3.4 (9.694.224 bytes) | `694E63E5` | `cda07ebdc96187726f71659a4483118ed94462a6` |
 | Traduzida v1.3.3 (9.674.320 bytes) | `57753E13` | `92fb098099dc19bf8b47e94e7752d0c3cf7a229f` |
 | Traduzida v1.3.2 (9.672.488 bytes) | `8618EBED` | `3652d8b75e87c3492672ce86dc0992b4a03d58af` |
 | Traduzida v1.3.1 (9.658.508 bytes) | `D41E95A0` | `8aec86719538e02d0e00db6261b304d2076c8424` |
@@ -65,7 +66,7 @@ A tradução foi feita com ajuda de IA, sob direção e revisão humana:
   das rodadas de revisão.
 - **Kimi (pelo OpenCode):** revisão de fidelidade ao japonês e de gramática.
 - **Revisão humana (Epion, Setor 16):** todas as decisões de nomes, termos,
-  tratamentos e adaptações, e os testes jogando.
+  tratamentos e adaptações, a revisão e os testes.
 
 A revisão em jogo **não é total**: o jogo ainda não foi zerado com a
 tradução. Achou um erro? [Abra uma issue](../../issues) dizendo onde foi e,

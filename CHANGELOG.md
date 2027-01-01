@@ -1,5 +1,17 @@
 # Histórico de versões
 
+## v1.3.4 (31/12/2026)
+
+- 59 falas corrigidas contra o japonês: erros de sentido, falas em que
+  alguém falava da pessoa à sua frente como se ela não estivesse ali, e a
+  grafia de títulos, como "Príncipe Myrddin".
+- Narração entre capítulos: nove linhas apagavam um pedaço da moldura da
+  janela. Só as quebras de linha mudaram.
+- "Tropa Thea" saía cortado no mapa e na batalha e virou "Trop. Thea"; o
+  nome de uma classe perdia a última letra na ficha.
+- Arena: a seta de continuar saía pela borda da tela.
+- Nas falas, o ponto e vírgula parecia dois-pontos. Ganhou cauda.
+
 ## v1.3.3 (26/12/2026)
 
 - Uma fala do capítulo 1 e trechos de mais cinco conversas saíam pela borda
@@ -88,8 +100,6 @@ Destinos dos personagens, no fim do jogo:
 - Todo o texto do jogo traduzido do japonês: diálogos, conversas de apoio,
   epílogos, menus, itens, classes, descrições, janelas de ajuda e mensagens
   de batalha.
-- Quatro rodadas de revisão: fidelidade ao japonês, gramática,
-  consistência de nomes e tratamentos, e naturalidade.
 - Gráficos com texto traduzidos na letra original: tela-título, menus,
   títulos de capítulo, faixas de turno, status, preparação, mapa-múndi,
   Mapa Desafio, Arena de Conexão, tela de batalha, fim de jogo, narrações
